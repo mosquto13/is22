@@ -1,0 +1,17 @@
+cmena tekushey group1
+newgrp <imya gruppy>
+newgrp group1
+
+smena vladel'ca/ gruppy obekta
+sudo chown <imya vladel'ca:imya gruppy> <imya obekta>
+sudo chown  us1:group1 /home/student/Folder1
+sudo chown : group1 /home/student/Folder1/TMP1
+
+izmeneniya rezhima dostupa 
+sudo chmod <noviy rezhim dostupa> <imya obekta>
+sudo chmod 666 /homestudent/Folder1/TMP1/test1.txt
+sudo chmod ugo+rwx-rwx /home/student/Folder1/TMP1/test2.txt
+
+prosmotr info ob obekte
+stat <imya obekta>
+stat /home/student/Folder3
